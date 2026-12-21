@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-20T10:06:24Z",
+  "generated": "2026-12-21T11:45:56Z",
   "standalone": [
     {
       "id": "retroarch",
@@ -746,12 +746,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/gambatte_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "099704dc"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/gambatte_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "a413dc54"
           }
         }
@@ -767,12 +767,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/mgba_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "613c5f37"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/mgba_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "a5bae2ea"
           }
         }
@@ -786,12 +786,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/melondsds_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "78c08a1d"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/melondsds_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "d06b7c9a"
           }
         }
@@ -805,12 +805,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/mesen_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "cedfd54e"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/mesen_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "682fb7bf"
           }
         }
@@ -824,12 +824,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/fceumm_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "625a6137"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/fceumm_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "8d89ab5e"
           }
         }
@@ -843,12 +843,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/snes9x_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "e0a1afea"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/snes9x_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "46300c90"
           }
         }
@@ -862,12 +862,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/mupen64plus_next_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "6c6200d6"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/mupen64plus_next_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "485cae52"
           }
         }
@@ -883,12 +883,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/flycast_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "56fd919e"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/flycast_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "a7ac43e9"
           }
         }
@@ -902,12 +902,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/swanstation_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "c6f526e9"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/swanstation_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "7ef2ff38"
           }
         }
@@ -921,8 +921,8 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/mednafen_psx_hw_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "c239a123"
+            "version": "2026-12-21",
+            "crc32": "99bc7b24"
           }
         }
       },
@@ -935,13 +935,13 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/pcsx_rearmed_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "5875c82b"
+            "version": "2026-12-21",
+            "crc32": "f271aba5"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/pcsx_rearmed_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "836853a7"
+            "version": "2026-12-21",
+            "crc32": "f6d2d7fc"
           }
         }
       },
@@ -954,13 +954,13 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/ppsspp_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "53a7bd69"
+            "version": "2026-12-21",
+            "crc32": "714143a3"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/ppsspp_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "ab003d21"
+            "version": "2026-12-21",
+            "crc32": "d5115312"
           }
         }
       },
@@ -973,12 +973,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/nestopia_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "b94c8905"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/nestopia_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "925d1dcb"
           }
         }
@@ -993,7 +993,7 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/sameboy_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "54579d8e"
           }
         }
@@ -1007,12 +1007,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/gpsp_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "67a88587"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/gpsp_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "3d8d0e17"
           }
         }
@@ -1028,12 +1028,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/vbam_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "f65222fa"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/vbam_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "ae1d143f"
           }
         }
@@ -1047,12 +1047,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/desmume_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "75dcc4c4"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/desmume_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "0a47bbce"
           }
         }
@@ -1066,7 +1066,7 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/bsnes_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "18065230"
           }
         }
@@ -1080,12 +1080,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/parallel_n64_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "a05a51f8"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/parallel_n64_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "6413d42b"
           }
         }
@@ -1099,12 +1099,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/melonds_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "c84ccd55"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/melonds_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "2537e56a"
           }
         }
@@ -1118,12 +1118,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/mednafen_vb_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "e80a7888"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/mednafen_vb_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "bd31d191"
           }
         }
@@ -1137,12 +1137,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/pokemini_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "5efb7f3a"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/pokemini_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "2e92452b"
           }
         }
@@ -1160,12 +1160,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/genesis_plus_gx_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "8cc7dce9"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/genesis_plus_gx_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "da84a62f"
           }
         }
@@ -1182,12 +1182,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/picodrive_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "b769fa8e"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/picodrive_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "297909e1"
           }
         }
@@ -1202,12 +1202,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/mednafen_pce_fast_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "cd9cd0fd"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/mednafen_pce_fast_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "921beede"
           }
         }
@@ -1223,12 +1223,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/mednafen_pce_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "b72d07a5"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/mednafen_pce_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "d90951f4"
           }
         }
@@ -1244,12 +1244,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/mednafen_supergrafx_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "521e6850"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/mednafen_supergrafx_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "01ecb3fa"
           }
         }
@@ -1263,7 +1263,7 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/mednafen_saturn_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "5102604f"
           }
         }
@@ -1277,12 +1277,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/yabasanshiro_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "c44fdd23"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/yabasanshiro_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "f3aed958"
           }
         }
@@ -1296,7 +1296,7 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/kronos_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "1f2dfc77"
           }
         }
@@ -1321,13 +1321,13 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/fbneo_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "14193dcd"
+            "version": "2026-12-21",
+            "crc32": "8e8b44c9"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/fbneo_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "f649613b"
+            "version": "2026-12-21",
+            "crc32": "90b15464"
           }
         }
       },
@@ -1340,12 +1340,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/neocd_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "85991a59"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/neocd_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "9de987a6"
           }
         }
@@ -1360,7 +1360,7 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/mame_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "17ab8d8c"
           }
         }
@@ -1375,13 +1375,13 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/mame2003_plus_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "f96a3516"
+            "version": "2026-12-21",
+            "crc32": "66719b5f"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/mame2003_plus_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "058e3d3d"
+            "version": "2026-12-21",
+            "crc32": "fe40ec49"
           }
         }
       },
@@ -1394,13 +1394,13 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/stella_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "af296030"
+            "version": "2026-12-21",
+            "crc32": "c575520f"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/stella_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "1e9eed09"
+            "version": "2026-12-21",
+            "crc32": "dce260ec"
           }
         }
       },
@@ -1413,12 +1413,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/handy_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "524e4ae6"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/handy_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "dc51125f"
           }
         }
@@ -1432,13 +1432,13 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/virtualjaguar_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "e37bc5c1"
+            "version": "2026-12-21",
+            "crc32": "6f44b0f4"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/virtualjaguar_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "bfee7de3"
+            "version": "2026-12-21",
+            "crc32": "00e5f741"
           }
         }
       },
@@ -1452,12 +1452,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/atari800_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "68d1ae36"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/atari800_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "1eaaef4a"
           }
         }
@@ -1471,12 +1471,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/prosystem_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "b5c4d2a3"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/prosystem_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "6f7706af"
           }
         }
@@ -1491,12 +1491,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/mednafen_ngp_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "f3b6215e"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/mednafen_ngp_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "5b7ce9df"
           }
         }
@@ -1511,12 +1511,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/mednafen_wswan_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "3a224a58"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/mednafen_wswan_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "689c7e92"
           }
         }
@@ -1532,12 +1532,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/bluemsx_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "1e649468"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/bluemsx_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "2e0454e4"
           }
         }
@@ -1554,13 +1554,13 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/puae_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "ebcd0e36"
+            "version": "2026-12-21",
+            "crc32": "c1d0efdf"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/puae_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "fd65ae89"
+            "version": "2026-12-21",
+            "crc32": "96200e7b"
           }
         }
       },
@@ -1573,13 +1573,13 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/hatari_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "214c1979"
+            "version": "2026-12-21",
+            "crc32": "2c35c6f1"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/hatari_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "bc8ccbca"
+            "version": "2026-12-21",
+            "crc32": "f8ed65e6"
           }
         }
       },
@@ -1592,13 +1592,13 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/hatarib_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "cc4f3af2"
+            "version": "2026-12-21",
+            "crc32": "6b6b9f84"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/hatarib_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "2d65c53a"
+            "version": "2026-12-21",
+            "crc32": "eff18b93"
           }
         }
       },
@@ -1611,13 +1611,13 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/vice_x64_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "533547bd"
+            "version": "2026-12-21",
+            "crc32": "4b40ac45"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/vice_x64_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "a44ebaed"
+            "version": "2026-12-21",
+            "crc32": "a2bd74b0"
           }
         }
       },
@@ -1630,13 +1630,13 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/vice_x64sc_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "ba325b3a"
+            "version": "2026-12-21",
+            "crc32": "1e984e04"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/vice_x64sc_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "cdf3b360"
+            "version": "2026-12-21",
+            "crc32": "25ca20d6"
           }
         }
       },
@@ -1649,13 +1649,13 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/vice_x128_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "a26323e4"
+            "version": "2026-12-21",
+            "crc32": "1ae316de"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/vice_x128_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "b09b8956"
+            "version": "2026-12-21",
+            "crc32": "9aeb4716"
           }
         }
       },
@@ -1668,13 +1668,13 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/vice_xvic_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "ec688009"
+            "version": "2026-12-21",
+            "crc32": "5d4e54c8"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/vice_xvic_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "1f8916c5"
+            "version": "2026-12-21",
+            "crc32": "0836b603"
           }
         }
       },
@@ -1687,13 +1687,13 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/vice_xplus4_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "a4bc3417"
+            "version": "2026-12-21",
+            "crc32": "93284817"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/vice_xplus4_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "ed1b9c9a"
+            "version": "2026-12-21",
+            "crc32": "0db9882f"
           }
         }
       },
@@ -1706,13 +1706,13 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/vice_xpet_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "43fc0523"
+            "version": "2026-12-21",
+            "crc32": "2130ad99"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/vice_xpet_libretro.so.zip",
-            "version": "2026-12-19",
-            "crc32": "c4708d90"
+            "version": "2026-12-21",
+            "crc32": "40d2fa75"
           }
         }
       },
@@ -1725,12 +1725,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/dosbox_pure_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "2223ea5b"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/dosbox_pure_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "7830f775"
           }
         }
@@ -1744,12 +1744,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/scummvm_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-20",
             "crc32": "bf024da1"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/scummvm_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-20",
             "crc32": "52929665"
           }
         }
@@ -1763,12 +1763,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/opera_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "4a0488fd"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/opera_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "0a4089c1"
           }
         }
@@ -1782,12 +1782,12 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/prboom_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "2c744e9b"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/prboom_libretro.so.zip",
-            "version": "2026-12-19",
+            "version": "2026-12-21",
             "crc32": "1236364e"
           }
         }

@@ -31,11 +31,19 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 FORMAT = 1
-ARCHES = ("x86_64", "aarch64")
+LINUX = ("x86_64", "aarch64")
+WINDOWS = "windows-x86_64"   # a key that the versions of ES for Linux do not look for
+ARCHES = (*LINUX, WINDOWS)
 BUILD_TYPES = ("appimage", "archive", "flatpak")
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9_.-]*$")
+PORTABLE_RE = re.compile(r"^[A-Za-z0-9_][A-Za-z0-9_.-]*/?$")
 
-BUILDBOT = "https://buildbot.libretro.com/nightly/linux/{arch}/latest"
+# architecture -> its folder on the buildbot, and the extension of a core
+BUILDBOT = {
+    "x86_64": ("https://buildbot.libretro.com/nightly/linux/x86_64/latest", "so"),
+    "aarch64": ("https://buildbot.libretro.com/nightly/linux/aarch64/latest", "so"),
+    WINDOWS: ("https://buildbot.libretro.com/nightly/windows/x86_64/latest", "dll"),
+}
 CORE_INFO_URL = "https://buildbot.libretro.com/assets/frontend/info.zip"
 USER_AGENT = "es-re-catalog-builder"
 # Flathub publishes a 128x128 icon for every app: the logo of last resort.
@@ -91,6 +99,7 @@ class Resolver:
         self.hasher = hasher
         self.errors: list[str] = []
         self._releases: dict[str, list[dict[str, Any]]] = {}
+        self._pages: dict[str, str] = {}
         self._indexes: dict[str, dict[str, tuple[str, str]]] = {}
         self._previous_builds: dict[tuple[str, str], list[dict[str, Any]]] = {}
         self._previous_cores: dict[tuple[str, str], dict[str, Any]] = {}
@@ -162,7 +171,10 @@ class Resolver:
         missing = {"url", "version"} - set(pattern.groupindex)
         if missing:
             raise SourceError(f"page pattern needs named groups {', '.join(sorted(missing))}")
-        html = self.get(src["page"], None).decode("utf-8", "replace")
+        # One page can have the builds of all the architectures: dolphin-emu.org refuses to give it again at once
+        if src["page"] not in self._pages:
+            self._pages[src["page"]] = self.get(src["page"], None).decode("utf-8", "replace")
+        html = self._pages[src["page"]]
         match = pattern.search(html)
         if not match:
             raise SourceError(f"{src['page']}: no match for /{src['pattern']}/")
@@ -172,6 +184,8 @@ class Resolver:
         build: dict[str, Any] = {"type": src["type"], "url": url, "version": version}
         if src["type"] == "archive":
             build["exec"] = src["exec"]
+            if "portable" in src:
+                build["portable"] = src["portable"]
         # Hashing means downloading the whole file: reuse the previous hash when nothing changed.
         for old in self._previous_builds.get((emu_id, arch), []):
             if old.get("url") == url and old.get("version") == version and old.get("sha256"):
@@ -219,7 +233,7 @@ class Resolver:
     def index(self, arch: str) -> dict[str, tuple[str, str]]:
         """file name -> (date, crc32) from the buildbot's .index-extended."""
         if arch not in self._indexes:
-            text = self.get(BUILDBOT.format(arch=arch) + "/.index-extended", None).decode()
+            text = self.get(BUILDBOT[arch][0] + "/.index-extended", None).decode()
             entries = {}
             for line in text.splitlines():
                 parts = line.split()
@@ -233,14 +247,15 @@ class Resolver:
         out = {k: core[k] for k in ("id", "name", "systems") if k in core}
         if "description" in core:
             out["description"] = core["description"]
-        file = f"{core.get('file', core['id'])}_libretro.so.zip"
         builds = {}
         for arch in core.get("arch", ARCHES):
+            folder, extension = BUILDBOT[arch]
+            file = f"{core.get('file', core['id'])}_libretro.{extension}.zip"
             try:
                 entry = self.index(arch).get(file)
                 if entry is None:
                     raise SourceError(f"{file} is not on the buildbot")
-                builds[arch] = {"url": f"{BUILDBOT.format(arch=arch)}/{file}",
+                builds[arch] = {"url": f"{folder}/{file}",
                                 "version": entry[0], "crc32": entry[1]}
             except SourceError as e:
                 self.errors.append(f"core {core['id']} ({arch}): {e}")
@@ -333,6 +348,8 @@ def validate_sources(sources: dict[str, Any]) -> list[str]:
                         problems.append(f"{ident} ({arch}): needs repo+asset, page+pattern or url+version")
                     if kind == "archive" and "exec" not in src:
                         problems.append(f"{ident} ({arch}): archive needs exec")
+                    if "portable" in src and not PORTABLE_RE.match(str(src["portable"])):
+                        problems.append(f"{ident} ({arch}): bad portable {src['portable']!r}")
     return problems
 
 

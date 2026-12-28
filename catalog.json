@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-27T11:08:27Z",
+  "generated": "2026-12-28T00:55:40Z",
   "standalone": [
     {
       "id": "retroarch",
@@ -39,6 +39,16 @@
             "ref": "org.libretro.RetroArch",
             "remote": "flathub"
           }
+        ],
+        "windows-x86_64": [
+          {
+            "type": "archive",
+            "url": "https://buildbot.libretro.com/stable/1.22.2/windows/x86_64/RetroArch.7z",
+            "version": "1.22.2",
+            "exec": "^retroarch\\.exe$",
+            "sha256": "b2139b1d0f9d4526dc6b5ce23cbb3efdc766096fa6f2c3df016818b486ac6372",
+            "size": 202509078
+          }
         ]
       },
       "logo": "https://dl.flathub.org/repo/appstream/x86_64/icons/128x128/org.libretro.RetroArch.png"
@@ -74,6 +84,17 @@
             "sha256": "018ca8d2c4ee0556fa4ea4515d72b1da09f1365e3ced3618458788e98c728f5b",
             "size": 90759424
           }
+        ],
+        "windows-x86_64": [
+          {
+            "type": "archive",
+            "url": "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-windows-x64-release.zip",
+            "version": "latest-2026-12-26",
+            "exec": "^duckstation-qt.*\\.exe$",
+            "portable": "portable.txt",
+            "sha256": "ce22b844ac3c90fa26bed5addf9c26e20d3540b71c4e9246a14b6fdc341042fb",
+            "size": 78240902
+          }
         ]
       },
       "logo": "logos/duckstation.png"
@@ -103,6 +124,17 @@
             "type": "flatpak",
             "ref": "net.pcsx2.PCSX2",
             "remote": "flathub"
+          }
+        ],
+        "windows-x86_64": [
+          {
+            "type": "archive",
+            "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.8.2/pcsx2-v2.8.2-windows-x64-Qt.7z",
+            "version": "v2.8.2",
+            "exec": "^pcsx2-qt\\.exe$",
+            "portable": "portable.txt",
+            "sha256": "7dfc829ca1994cc1045ac49f05e39b6cf968b72e6a374c40e05c2a2b4ac200b4",
+            "size": 25670075
           }
         ]
       },
@@ -141,6 +173,17 @@
             "version": "build-127867be7ace3eb40b2bdc0ac0b2e75bfedce18b",
             "sha256": "e2d7ea9d7c89579c3dba706696af10db00c90a83593914903a4fffb6f32d6b1d",
             "size": 79964923
+          }
+        ],
+        "windows-x86_64": [
+          {
+            "type": "archive",
+            "url": "https://github.com/RPCS3/rpcs3-binaries-win/releases/download/build-127867be7ace3eb40b2bdc0ac0b2e75bfedce18b/rpcs3-v0.0.44-20783-127867be_win64_msvc.7z",
+            "version": "build-127867be7ace3eb40b2bdc0ac0b2e75bfedce18b",
+            "exec": "^rpcs3\\.exe$",
+            "portable": "portable/",
+            "sha256": "86704603ad1889da591bed5cfa05b57631681e931db2b3482f176e7be6fde79d",
+            "size": 36659823
           }
         ]
       },
@@ -188,6 +231,16 @@
             "ref": "org.ppsspp.PPSSPP",
             "remote": "flathub"
           }
+        ],
+        "windows-x86_64": [
+          {
+            "type": "archive",
+            "url": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-v2.0.2-Windows-x64.zip",
+            "version": "v2.0.2",
+            "exec": "^PPSSPPWindows64\\.exe$",
+            "sha256": "2daea2ef643667d199978168d4a45d15dea50a37d0136a6f5283a68855250b0c",
+            "size": 20742586
+          }
         ]
       },
       "logo": "https://dl.flathub.org/repo/appstream/x86_64/icons/128x128/org.ppsspp.PPSSPP.png"
@@ -233,6 +286,17 @@
             "ref": "net.kuribo64.melonDS",
             "remote": "flathub"
           }
+        ],
+        "windows-x86_64": [
+          {
+            "type": "archive",
+            "url": "https://github.com/melonDS-emu/melonDS/releases/download/1.1/melonDS-1.1-windows-x86_64.zip",
+            "version": "1.1",
+            "exec": "^melonDS\\.exe$",
+            "portable": "portable/",
+            "sha256": "9f3f8a244103be20b5b657af5b0ed1b2a66bb20a7181476a6d294c9a53d4f8c8",
+            "size": 19484283
+          }
         ]
       },
       "logo": "https://dl.flathub.org/repo/appstream/x86_64/icons/128x128/net.kuribo64.melonDS.png"
@@ -263,6 +327,17 @@
             "ref": "org.azahar_emu.Azahar",
             "remote": "flathub"
           }
+        ],
+        "windows-x86_64": [
+          {
+            "type": "archive",
+            "url": "https://github.com/azahar-emu/azahar/releases/download/2127.1.1/azahar-windows-msvc-2127.1.1.zip",
+            "version": "2127.1.1",
+            "exec": "^azahar\\.exe$",
+            "portable": "user/",
+            "sha256": "8112649fa70d582d3df3659991b369b50278c37782cd2881d52cc462fbad22d1",
+            "size": 53744422
+          }
         ]
       },
       "logo": "https://dl.flathub.org/repo/appstream/x86_64/icons/128x128/org.azahar_emu.Azahar.png"
@@ -283,10 +358,10 @@
         "x86_64": [
           {
             "type": "appimage",
-            "url": "https://dl.dolphin-emu.org/releases/2609b/dolphin-2609b-x64.AppImage",
-            "version": "2609b",
-            "sha256": "0552108226dd2cdb912973cafc6d94bb68b1a7495756e2d3024fce69ff376c4d",
-            "size": 100022776
+            "url": "https://dl.dolphin-emu.org/releases/2612/dolphin-2612-x64.AppImage",
+            "version": "2612",
+            "sha256": "ed4559203f9212cd9a265dd5cdec08219b8918f5b7fea75f9a32a67ac688bd01",
+            "size": 96770552
           },
           {
             "type": "flatpak",
@@ -297,15 +372,26 @@
         "aarch64": [
           {
             "type": "appimage",
-            "url": "https://dl.dolphin-emu.org/releases/2609b/dolphin-2609b-arm64.AppImage",
-            "version": "2609b",
-            "sha256": "2cab10ca69276370fc3744cf1409fa9f038ee6014f1d482009f22dd67a97c3be",
-            "size": 92850696
+            "url": "https://dl.dolphin-emu.org/releases/2612/dolphin-2612-arm64.AppImage",
+            "version": "2612",
+            "sha256": "64cdf40240c8c1a913e8c20e203c3a55244748e4d6ce68c98db3959ed3dc1fd3",
+            "size": 89684488
           },
           {
             "type": "flatpak",
             "ref": "org.DolphinEmu.dolphin-emu",
             "remote": "flathub"
+          }
+        ],
+        "windows-x86_64": [
+          {
+            "type": "archive",
+            "url": "https://dl.dolphin-emu.org/releases/2612/dolphin-2612-x64.7z",
+            "version": "2612",
+            "exec": "^Dolphin\\.exe$",
+            "portable": "portable.txt",
+            "sha256": "fc5a702ef369a822cd29c61e114ee36499ad747fe7acdc439bc2a907e890f5ad",
+            "size": 20186772
           }
         ]
       },
@@ -336,6 +422,17 @@
             "type": "flatpak",
             "ref": "info.cemu.Cemu",
             "remote": "flathub"
+          }
+        ],
+        "windows-x86_64": [
+          {
+            "type": "archive",
+            "url": "https://github.com/cemu-project/Cemu/releases/download/v2.6/cemu-2.6-windows-x64.zip",
+            "version": "v2.6",
+            "exec": "^Cemu\\.exe$",
+            "portable": "portable/",
+            "sha256": "a6bcc2bc42a362d10213819948f3152fae7d47f70067f25939b51d3ddcfb0896",
+            "size": 26374093
           }
         ]
       },
@@ -370,6 +467,17 @@
             "sha256": "494014f67401bbbe7d48da7128d769734cf97863bfb2349d48cd2a118173e769",
             "size": 63596174
           }
+        ],
+        "windows-x86_64": [
+          {
+            "type": "archive",
+            "url": "https://stable.eden-emu.dev/v0.2.1/Eden-Windows-v0.2.1-amd64-gcc-standard.zip",
+            "version": "v0.2.1",
+            "exec": "^eden\\.exe$",
+            "portable": "user/",
+            "sha256": "b9824ee73d0aa16e783d52c4d1772a84003133fa30cd8968c5edbe4ea435c32f",
+            "size": 41352380
+          }
         ]
       },
       "logo": "logos/eden.png"
@@ -395,6 +503,17 @@
             "version": "fritchii-v6.5",
             "sha256": "804b679b720c82bb5cee2c5f68ac59c5fbe8ffc7f16af3776ba1c4a15d0d243d",
             "size": 130324984
+          }
+        ],
+        "windows-x86_64": [
+          {
+            "type": "archive",
+            "url": "https://github.com/Frizti/Fritchii/releases/download/fritchii-v6.5/Fritchii-v6.5-Windows-x64.zip",
+            "version": "fritchii-v6.5",
+            "exec": "^lichii\\.exe$",
+            "portable": "user/",
+            "sha256": "24a8aadfa5741dd71e4285d79a764fe2f573f9f180b1c04a2ac508d39057e3f9",
+            "size": 75088049
           }
         ]
       },
@@ -434,6 +553,17 @@
             "sha256": "fce28ca310bc465948a5dae904e85679b50290045c0a4fe0cd33709df2f0c614",
             "size": 16726536
           }
+        ],
+        "windows-x86_64": [
+          {
+            "type": "archive",
+            "url": "https://github.com/xemu-project/xemu/releases/download/v0.8.141/xemu-0.8.141-windows-x86_64.zip",
+            "version": "v0.8.141",
+            "exec": "^xemu\\.exe$",
+            "portable": "xemu.toml",
+            "sha256": "41e17e305b5b3e80d3a6d4336000077b362a2e38689684fd682a87090682a1c5",
+            "size": 11553261
+          }
         ]
       },
       "logo": "https://dl.flathub.org/repo/appstream/x86_64/icons/128x128/app.xemu.xemu.png"
@@ -454,10 +584,21 @@
         "x86_64": [
           {
             "type": "appimage",
-            "url": "https://github.com/has207/xenia-edge/releases/download/20261126.0/xenia_edge_linux.AppImage",
-            "version": "20261126.0",
-            "sha256": "94a6741eac05d4ce5984719691601deb61c6520b9e2dfd1733591d2658cdd3ae",
-            "size": 30767608
+            "url": "https://github.com/has207/xenia-edge/releases/download/20261227.2/xenia_edge_20261227.2_linux.AppImage",
+            "version": "20261227.2",
+            "sha256": "63ae46622a2819064e95d1a4794303abe6ed4fd2af96d8e2b715049a743919b5",
+            "size": 33065464
+          }
+        ],
+        "windows-x86_64": [
+          {
+            "type": "archive",
+            "url": "https://github.com/has207/xenia-edge/releases/download/20261227.2/xenia_edge_20261227.2_windows.zip",
+            "version": "20261227.2",
+            "exec": "^xenia.*\\.exe$",
+            "portable": "portable.txt",
+            "sha256": "d70f3d229127444a327cdb25206a69140d2807300522e6d760d85eca9eb04d0f",
+            "size": 17573456
           }
         ]
       },
@@ -490,6 +631,16 @@
             "ref": "org.flycast.Flycast",
             "remote": "flathub"
           }
+        ],
+        "windows-x86_64": [
+          {
+            "type": "archive",
+            "url": "https://github.com/flyinghead/flycast/releases/download/v2.7/flycast-win64-2.7.zip",
+            "version": "v2.7",
+            "exec": "^flycast\\.exe$",
+            "sha256": "7edf489ba6b3053703a18ce8233767eb71a2d89e4bda0421b312c2167a739161",
+            "size": 9885102
+          }
         ]
       },
       "logo": "https://dl.flathub.org/repo/appstream/x86_64/icons/128x128/org.flycast.Flycast.png"
@@ -520,6 +671,17 @@
             "ref": "io.github.dosbox-staging",
             "remote": "flathub"
           }
+        ],
+        "windows-x86_64": [
+          {
+            "type": "archive",
+            "url": "https://github.com/dosbox-staging/dosbox-staging/releases/download/v0.83.1/dosbox-staging-windows-x64-v0.83.1.zip",
+            "version": "v0.83.1",
+            "exec": "^dosbox\\.exe$",
+            "portable": "dosbox-staging.conf",
+            "sha256": "22026101687c74f6d7b5443a114a3236f419d3651b20d09aec973031e8a1aec0",
+            "size": 37668364
+          }
         ]
       },
       "logo": "https://dl.flathub.org/repo/appstream/x86_64/icons/128x128/io.github.dosbox-staging.png"
@@ -548,6 +710,17 @@
             "type": "flatpak",
             "ref": "org.scummvm.ScummVM",
             "remote": "flathub"
+          }
+        ],
+        "windows-x86_64": [
+          {
+            "type": "archive",
+            "url": "https://downloads.scummvm.org/frs/scummvm/2026.4.0/scummvm-2026.4.0-win32-x86_64.zip",
+            "version": "2026.4.0",
+            "exec": "^scummvm\\.exe$",
+            "portable": "scummvm.ini",
+            "sha256": "fb60cfc0828ed86ef24a60c04b9390676493ab85892d81c56d1de90367d56736",
+            "size": 123325985
           }
         ]
       },
@@ -599,18 +772,29 @@
           {
             "type": "appimage",
             "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/Vita3K-x86_64.AppImage",
-            "version": "continuous-2026-12-27",
-            "sha256": "50f7ba4af14f9496265ac806f62ceffef12d83f3daf3f322464f6426134d8c7b",
-            "size": 91238792
+            "version": "continuous-2026-12-28",
+            "sha256": "ff8d37df91e474955c194f550df6b80b1dc238675930891ed55b774982cb3eae",
+            "size": 91250711
           }
         ],
         "aarch64": [
           {
             "type": "appimage",
             "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/Vita3K-aarch64.AppImage",
-            "version": "continuous-2026-12-27",
-            "sha256": "66ca7f7437492fcc65c382839589657d3c838a24e1d934c4dfca9ee1a64700fe",
-            "size": 91690400
+            "version": "continuous-2026-12-28",
+            "sha256": "aa2796701b54e6c123b98b372588c6f5345be5c6bb09068a17e47a4bf79f8f8c",
+            "size": 91692288
+          }
+        ],
+        "windows-x86_64": [
+          {
+            "type": "archive",
+            "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
+            "version": "continuous-2026-12-28",
+            "exec": "^Vita3K\\.exe$",
+            "portable": "portable/",
+            "sha256": "520da75dfc6423022f8df2710575f7f9e72bd5d4e1bb3ae28393da0b78f28506",
+            "size": 38448587
           }
         ]
       }
@@ -636,6 +820,17 @@
             "sha256": "728a44c433dce59dceff0c24e66fe6e786e2edf3e4243084afd40253ca666a66",
             "size": 35651930
           }
+        ],
+        "windows-x86_64": [
+          {
+            "type": "archive",
+            "url": "https://github.com/shadps4-emu/shadPS4/releases/download/v.0.22.0/shadps4-win64-sdl-0.22.0.zip",
+            "version": "v.0.22.0",
+            "exec": "^shadPS4\\.exe$",
+            "portable": "user/",
+            "sha256": "ca95a26142b93db98f66888cce672cda984f9dcc9e4797846f942b2fefa26938",
+            "size": 33977659
+          }
         ]
       }
     },
@@ -660,6 +855,16 @@
             "exec": "^redream$",
             "sha256": "6f1eec9e4bab7411dbee08192a2ae6c133a2ae08af98b25afab4d61060fc0466",
             "size": 2060263
+          }
+        ],
+        "windows-x86_64": [
+          {
+            "type": "archive",
+            "url": "https://redream.io/download/redream.x86_64-windows-v1.5.0.zip",
+            "version": "1.5.0",
+            "exec": "^redream\\.exe$",
+            "sha256": "c29b1faf56df9c9926cfb77f874484571fbe8e59689b1a39091425ab309e6463",
+            "size": 2913624
           }
         ]
       }
@@ -728,6 +933,16 @@
             "ref": "org.openmsx.openMSX",
             "remote": "flathub"
           }
+        ],
+        "windows-x86_64": [
+          {
+            "type": "archive",
+            "url": "https://github.com/openMSX/openMSX/releases/download/RELEASE_22_0/openmsx-22.0-windows-vc-x64-bin.zip",
+            "version": "RELEASE_22_0",
+            "exec": "^openmsx\\.exe$",
+            "sha256": "7168fe87d868915e49cca006a9e6132198cedf393be973b58d53fe0df286f7c9",
+            "size": 8707109
+          }
         ]
       },
       "logo": "https://dl.flathub.org/repo/appstream/x86_64/icons/128x128/org.openmsx.openMSX.png"
@@ -753,6 +968,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/gambatte_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "740ad8ac"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/gambatte_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "ab9d601d"
           }
         }
       },
@@ -774,6 +994,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/mgba_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "a5bae2ea"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/mgba_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "5e6e7077"
           }
         }
       },
@@ -793,6 +1018,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/melondsds_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "d06b7c9a"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/melondsds_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "cab3fc12"
           }
         }
       },
@@ -812,6 +1042,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/mesen_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "682fb7bf"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/mesen_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "49aae191"
           }
         }
       },
@@ -825,12 +1060,17 @@
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/fceumm_libretro.so.zip",
             "version": "2026-12-27",
-            "crc32": "204c28af"
+            "crc32": "09e1f7c3"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/fceumm_libretro.so.zip",
             "version": "2026-12-27",
-            "crc32": "7b0a7d94"
+            "crc32": "f9b585ed"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/fceumm_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "515b1182"
           }
         }
       },
@@ -850,6 +1090,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/snes9x_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "46300c90"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/snes9x_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "187545ff"
           }
         }
       },
@@ -869,6 +1114,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/mupen64plus_next_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "485cae52"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/mupen64plus_next_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "6e23f0b8"
           }
         }
       },
@@ -890,6 +1140,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/flycast_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "b2c62fd4"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/flycast_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "3a08832d"
           }
         }
       },
@@ -903,12 +1158,17 @@
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/swanstation_libretro.so.zip",
             "version": "2026-12-27",
-            "crc32": "8611dbd0"
+            "crc32": "a0f2f7c5"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/swanstation_libretro.so.zip",
             "version": "2026-12-27",
-            "crc32": "c273e865"
+            "crc32": "9773ac11"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/swanstation_libretro.dll.zip",
+            "version": "2026-12-24",
+            "crc32": "0a0cebaf"
           }
         }
       },
@@ -922,7 +1182,12 @@
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/mednafen_psx_hw_libretro.so.zip",
             "version": "2026-12-27",
-            "crc32": "2d2898bc"
+            "crc32": "df43a048"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/mednafen_psx_hw_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "f4689939"
           }
         }
       },
@@ -942,6 +1207,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/pcsx_rearmed_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "0dbcfe9d"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/pcsx_rearmed_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "23d0cc6c"
           }
         }
       },
@@ -961,6 +1231,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/ppsspp_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "f91f7c79"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/ppsspp_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "a115e406"
           }
         }
       },
@@ -980,6 +1255,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/nestopia_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "7bc6e285"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/nestopia_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "ee14048c"
           }
         }
       },
@@ -995,6 +1275,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/sameboy_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "54579d8e"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/sameboy_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "bdb58433"
           }
         }
       },
@@ -1008,12 +1293,17 @@
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/gpsp_libretro.so.zip",
             "version": "2026-12-27",
-            "crc32": "3d55dc3a"
+            "crc32": "df282051"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/gpsp_libretro.so.zip",
             "version": "2026-12-27",
-            "crc32": "8ca8a3d2"
+            "crc32": "78899e8f"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/gpsp_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "33b4d944"
           }
         }
       },
@@ -1035,6 +1325,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/vbam_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "ae1d143f"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/vbam_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "601550ae"
           }
         }
       },
@@ -1054,6 +1349,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/desmume_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "0a47bbce"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/desmume_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "874dc44c"
           }
         }
       },
@@ -1068,6 +1368,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/bsnes_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "18065230"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/bsnes_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "0d9226b9"
           }
         }
       },
@@ -1081,12 +1386,17 @@
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/parallel_n64_libretro.so.zip",
             "version": "2026-12-27",
-            "crc32": "9e18e4c2"
+            "crc32": "37d51d3f"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/parallel_n64_libretro.so.zip",
             "version": "2026-12-27",
-            "crc32": "8f1539b3"
+            "crc32": "679d13f3"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/parallel_n64_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "600fedd8"
           }
         }
       },
@@ -1106,6 +1416,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/melonds_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "d5c34161"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/melonds_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "0524c4d4"
           }
         }
       },
@@ -1125,6 +1440,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/mednafen_vb_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "bd31d191"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/mednafen_vb_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "eb68013d"
           }
         }
       },
@@ -1144,6 +1464,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/pokemini_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "2e92452b"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/pokemini_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "b558b885"
           }
         }
       },
@@ -1167,6 +1492,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/genesis_plus_gx_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "a960b00d"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/genesis_plus_gx_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "e5fbe314"
           }
         }
       },
@@ -1189,6 +1519,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/picodrive_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "297909e1"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/picodrive_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "b0d22f7d"
           }
         }
       },
@@ -1209,6 +1544,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/mednafen_pce_fast_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "921beede"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/mednafen_pce_fast_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "28c84f4d"
           }
         }
       },
@@ -1224,12 +1564,17 @@
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/mednafen_pce_libretro.so.zip",
             "version": "2026-12-27",
-            "crc32": "c156a452"
+            "crc32": "59844a42"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/mednafen_pce_libretro.so.zip",
             "version": "2026-12-27",
-            "crc32": "3646f578"
+            "crc32": "97477ac3"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/mednafen_pce_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "d77a29d6"
           }
         }
       },
@@ -1251,6 +1596,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/mednafen_supergrafx_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "01ecb3fa"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/mednafen_supergrafx_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "3b93a67e"
           }
         }
       },
@@ -1265,6 +1615,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/mednafen_saturn_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "6ecaac62"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/mednafen_saturn_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "697e6d6f"
           }
         }
       },
@@ -1284,6 +1639,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/yabasanshiro_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "f3aed958"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/yabasanshiro_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "6fda0c34"
           }
         }
       },
@@ -1298,6 +1658,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/kronos_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "1f2dfc77"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/kronos_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "41e39a8e"
           }
         }
       },
@@ -1327,7 +1692,12 @@
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/fbneo_libretro.so.zip",
             "version": "2026-12-27",
-            "crc32": "40d05f26"
+            "crc32": "2344228d"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/fbneo_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "447bfc96"
           }
         }
       },
@@ -1347,6 +1717,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/neocd_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "9de987a6"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/neocd_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "2b3d62ba"
           }
         }
       },
@@ -1362,6 +1737,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/mame_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "17ab8d8c"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/mame_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "9df5a52a"
           }
         }
       },
@@ -1376,12 +1756,17 @@
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/mame2003_plus_libretro.so.zip",
             "version": "2026-12-27",
-            "crc32": "8a251360"
+            "crc32": "80c79246"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/mame2003_plus_libretro.so.zip",
             "version": "2026-12-27",
-            "crc32": "06ab2cf2"
+            "crc32": "5215b825"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/mame2003_plus_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "dab078aa"
           }
         }
       },
@@ -1401,6 +1786,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/stella_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "2d04e35b"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/stella_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "b004539c"
           }
         }
       },
@@ -1420,6 +1810,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/handy_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "dc51125f"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/handy_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "104b7293"
           }
         }
       },
@@ -1439,6 +1834,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/virtualjaguar_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "a831b18f"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/virtualjaguar_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "b01ab437"
           }
         }
       },
@@ -1459,6 +1859,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/atari800_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "a8953abb"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/atari800_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "7d9eddaa"
           }
         }
       },
@@ -1478,6 +1883,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/prosystem_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "6f7706af"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/prosystem_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "c93b1a8f"
           }
         }
       },
@@ -1498,6 +1908,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/mednafen_ngp_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "5b7ce9df"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/mednafen_ngp_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "6d49e80b"
           }
         }
       },
@@ -1518,6 +1933,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/mednafen_wswan_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "7db7ecae"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/mednafen_wswan_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "399cc911"
           }
         }
       },
@@ -1539,6 +1959,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/bluemsx_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "2e0454e4"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/bluemsx_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "72de6c66"
           }
         }
       },
@@ -1561,6 +1986,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/puae_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "6d6365fc"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/puae_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "7e5ec5fa"
           }
         }
       },
@@ -1580,6 +2010,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/hatari_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "9c35ee78"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/hatari_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "3144ec77"
           }
         }
       },
@@ -1599,6 +2034,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/hatarib_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "015b7300"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/hatarib_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "e8e4e113"
           }
         }
       },
@@ -1618,6 +2058,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/vice_x64_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "817b84aa"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/vice_x64_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "d734c646"
           }
         }
       },
@@ -1637,6 +2082,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/vice_x64sc_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "c61ac16d"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/vice_x64sc_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "4e5c507b"
           }
         }
       },
@@ -1656,6 +2106,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/vice_x128_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "485ff29f"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/vice_x128_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "46fbb919"
           }
         }
       },
@@ -1675,6 +2130,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/vice_xvic_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "582ca47f"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/vice_xvic_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "d9239e1a"
           }
         }
       },
@@ -1694,6 +2154,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/vice_xplus4_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "70cba678"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/vice_xplus4_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "ee795676"
           }
         }
       },
@@ -1713,6 +2178,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/vice_xpet_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "aa111d44"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/vice_xpet_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "ff46d1c0"
           }
         }
       },
@@ -1732,6 +2202,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/dosbox_pure_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "7830f775"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/dosbox_pure_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "ba350569"
           }
         }
       },
@@ -1744,13 +2219,18 @@
         "builds": {
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/scummvm_libretro.so.zip",
-            "version": "2026-12-26",
+            "version": "2026-12-27",
             "crc32": "bf024da1"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/scummvm_libretro.so.zip",
-            "version": "2026-12-26",
+            "version": "2026-12-27",
             "crc32": "52929665"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/scummvm_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "c79acdcd"
           }
         }
       },
@@ -1770,6 +2250,11 @@
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/opera_libretro.so.zip",
             "version": "2026-12-27",
             "crc32": "0a4089c1"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/opera_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "f26dd5a0"
           }
         }
       },
@@ -1783,12 +2268,17 @@
           "x86_64": {
             "url": "https://buildbot.libretro.com/nightly/linux/x86_64/latest/prboom_libretro.so.zip",
             "version": "2026-12-27",
-            "crc32": "a45fa175"
+            "crc32": "ad3334ce"
           },
           "aarch64": {
             "url": "https://buildbot.libretro.com/nightly/linux/aarch64/latest/prboom_libretro.so.zip",
             "version": "2026-12-27",
-            "crc32": "3e3b6b27"
+            "crc32": "1c5b72a4"
+          },
+          "windows-x86_64": {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/prboom_libretro.dll.zip",
+            "version": "2026-12-27",
+            "crc32": "7b5b34c6"
           }
         }
       }

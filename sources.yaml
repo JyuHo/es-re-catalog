@@ -5,16 +5,19 @@
 #   id        the emulator name es-launcher and es_systems.cfg use (<emulator name="...">)
 #   binaries  executable names that mean "already installed by the system package manager"
 #   logo      optional: a file under logos/ or an https URL; defaults to the Flathub icon
-#   builds    per architecture, in order of preference. ES installs the first one it can:
+#   builds    per architecture (x86_64 and aarch64 for Linux, windows-x86_64), in order of preference. ES installs the first one it can:
 #     type: appimage   repo + asset (regex), page + pattern (named url/version groups), or url + version
 #     type: archive    same, plus exec: regex of the executable inside the archive
+#                      (its single top folder, if any, is removed first), and portable: the file, or
+#                      the folder/ when it ends with /, that makes the emulator keep its settings next
+#                      to it (Windows). Nothing when it always does.
 #     type: flatpak    ref (+ remote, default flathub), installed with flatpak --user
 #   GitHub sources may set prerelease: true, rolling: true (a tag such as "latest" that is
 #   re-published), tag: regex, and forge: base URL of a Forgejo/Gitea server.
 #
 # Cores (libretro buildbot nightlies)
 #   id      core name, as in <core name="..."> (file: buildbot name when it differs)
-#   arch    architectures to offer it on, default x86_64 and aarch64
+#   arch    architectures to offer it on, default x86_64, aarch64 and windows-x86_64
 
 standalone:
   - id: retroarch
@@ -31,6 +34,8 @@ standalone:
       aarch64:
         - { type: appimage, repo: pkgforge-dev/RetroArch-AppImage-Enhanced, asset: '^RetroArch-[0-9.]+-anylinux-aarch64\.AppImage$' }
         - { type: flatpak, ref: org.libretro.RetroArch }
+      windows-x86_64:
+        - { type: archive, page: 'https://www.retroarch.com/?page=platforms', pattern: '(?P<url>https://buildbot\.libretro\.com/stable/(?P<version>[0-9.]+)/windows/x86_64/RetroArch\.7z)', exec: '^retroarch\.exe$' }
 
   - id: duckstation
     name: DuckStation
@@ -45,6 +50,8 @@ standalone:
         - { type: appimage, repo: stenzek/duckstation, asset: '^DuckStation-x64\.AppImage$', rolling: true }
       aarch64:
         - { type: appimage, repo: stenzek/duckstation, asset: '^DuckStation-arm64\.AppImage$', rolling: true }
+      windows-x86_64:
+        - { type: archive, repo: stenzek/duckstation, asset: '^duckstation-windows-x64-release\.zip$', rolling: true, exec: '^duckstation-qt.*\.exe$', portable: portable.txt }
 
   - id: pcsx2
     name: PCSX2
@@ -56,6 +63,8 @@ standalone:
       x86_64:
         - { type: appimage, repo: PCSX2/pcsx2, asset: '^pcsx2-v[0-9.]+-linux-appimage-x64-Qt\.AppImage$' }
         - { type: flatpak, ref: net.pcsx2.PCSX2 }
+      windows-x86_64:
+        - { type: archive, repo: PCSX2/pcsx2, asset: '^pcsx2-v[0-9.]+-windows-x64-Qt\.7z$', exec: '^pcsx2-qt\.exe$', portable: portable.txt }
 
   - id: rpcs3
     name: RPCS3
@@ -69,6 +78,8 @@ standalone:
         - { type: flatpak, ref: net.rpcs3.RPCS3 }
       aarch64:
         - { type: appimage, repo: RPCS3/rpcs3-binaries-linux-arm64, asset: '^rpcs3-v.*_linux_aarch64\.AppImage$' }
+      windows-x86_64:
+        - { type: archive, repo: RPCS3/rpcs3-binaries-win, asset: '^rpcs3-v.*_win64_msvc\.7z$', exec: '^rpcs3\.exe$', portable: portable/ }
 
   - id: ppsspp
     name: PPSSPP
@@ -83,6 +94,8 @@ standalone:
       aarch64:
         - { type: appimage, repo: hrydgard/ppsspp, asset: '^PPSSPP-v[0-9.]+-anylinux-aarch64\.AppImage$' }
         - { type: flatpak, ref: org.ppsspp.PPSSPP }
+      windows-x86_64:
+        - { type: archive, repo: hrydgard/ppsspp, asset: '^PPSSPP-v[0-9.]+-Windows-x64\.zip$', exec: '^PPSSPPWindows64\.exe$' }
 
   - id: melonds
     name: melonDS
@@ -97,6 +110,8 @@ standalone:
       aarch64:
         - { type: archive, repo: melonDS-emu/melonDS, asset: '^melonDS-[0-9.]+-appimage-aarch64\.zip$', exec: '\.AppImage$' }
         - { type: flatpak, ref: net.kuribo64.melonDS }
+      windows-x86_64:
+        - { type: archive, repo: melonDS-emu/melonDS, asset: '^melonDS-[0-9.]+-windows-x86_64\.zip$', exec: '^melonDS\.exe$', portable: portable/ }
 
   - id: azahar
     name: Azahar
@@ -108,6 +123,8 @@ standalone:
       x86_64:
         - { type: appimage, repo: azahar-emu/azahar, asset: '^azahar\.AppImage$' }
         - { type: flatpak, ref: org.azahar_emu.Azahar }
+      windows-x86_64:
+        - { type: archive, repo: azahar-emu/azahar, asset: '^azahar-windows-msvc-[0-9.]+\.zip$', exec: '^azahar\.exe$', portable: user/ }
 
   - id: dolphin
     name: Dolphin
@@ -123,6 +140,8 @@ standalone:
       aarch64:
         - { type: appimage, page: https://dolphin-emu.org/download/, pattern: 'href="(?P<url>https://dl\.dolphin-emu\.org/releases/(?P<version>[^/"]+)/dolphin-(?P=version)-arm64\.AppImage)"' }
         - { type: flatpak, ref: org.DolphinEmu.dolphin-emu }
+      windows-x86_64:
+        - { type: archive, page: https://dolphin-emu.org/download/, pattern: 'href="(?P<url>https://dl\.dolphin-emu\.org/releases/(?P<version>[^/"]+)/dolphin-(?P=version)-x64\.7z)"', exec: '^Dolphin\.exe$', portable: portable.txt }
 
   - id: cemu
     name: Cemu
@@ -134,6 +153,8 @@ standalone:
       x86_64:
         - { type: appimage, repo: cemu-project/Cemu, asset: '^Cemu-[0-9.]+-x86_64\.AppImage$' }
         - { type: flatpak, ref: info.cemu.Cemu }
+      windows-x86_64:
+        - { type: archive, repo: cemu-project/Cemu, asset: '^cemu-[0-9.]+-windows-x64\.zip$', exec: '^Cemu\.exe$', portable: portable/ }
 
   - id: eden
     name: Eden
@@ -147,6 +168,8 @@ standalone:
         - { type: appimage, forge: https://git.eden-emu.dev, repo: eden-emu/eden, asset: '^Eden-Linux-v[0-9.]+-amd64-gcc-standard\.AppImage$' }
       aarch64:
         - { type: appimage, forge: https://git.eden-emu.dev, repo: eden-emu/eden, asset: '^Eden-Linux-v[0-9.]+-aarch64-gcc-standard\.AppImage$' }
+      windows-x86_64:
+        - { type: archive, forge: https://git.eden-emu.dev, repo: eden-emu/eden, asset: '^Eden-Windows-v[0-9.]+-amd64-gcc-standard\.zip$', exec: '^eden\.exe$', portable: user/ }
 
   - id: fritchii
     name: Fritchii
@@ -159,6 +182,8 @@ standalone:
     builds:
       x86_64:
         - { type: appimage, repo: Frizti/Fritchii, asset: '^Fritchii-v[0-9.]+-Linux-x86_64\.AppImage$' }
+      windows-x86_64:
+        - { type: archive, repo: Frizti/Fritchii, asset: '^Fritchii-v[0-9.]+-Windows-x64\.zip$', exec: '^lichii\.exe$', portable: user/ }
 
   - id: xemu
     name: xemu
@@ -172,6 +197,8 @@ standalone:
         - { type: flatpak, ref: app.xemu.xemu }
       aarch64:
         - { type: appimage, repo: xemu-project/xemu, asset: '^xemu-[0-9.]+-aarch64\.AppImage$' }
+      windows-x86_64:
+        - { type: archive, repo: xemu-project/xemu, asset: '^xemu-[0-9.]+-windows-x86_64\.zip$', exec: '^xemu\.exe$', portable: xemu.toml }
 
   - id: xenia-edge
     name: Xenia Edge
@@ -182,8 +209,9 @@ standalone:
     binaries: [xenia-edge, xenia_edge]
     builds:
       x86_64:
-        # Every release is tagged with a commit hash; the AppImage name never changes
-        - { type: appimage, repo: has207/xenia-edge, asset: '^xenia_edge_linux\.AppImage$' }
+        - { type: appimage, repo: has207/xenia-edge, asset: '^xenia_edge_[0-9.]+_linux\.AppImage$' }
+      windows-x86_64:
+        - { type: archive, repo: has207/xenia-edge, asset: '^xenia_edge_[0-9.]+_windows\.zip$', exec: '^xenia.*\.exe$', portable: portable.txt }
 
   - id: flycast
     name: Flycast
@@ -195,6 +223,8 @@ standalone:
       x86_64:
         - { type: appimage, repo: flyinghead/flycast, asset: '^flycast-x86_64-[0-9.]+\.AppImage$' }
         - { type: flatpak, ref: org.flycast.Flycast }
+      windows-x86_64:
+        - { type: archive, repo: flyinghead/flycast, asset: '^flycast-win64-[0-9.]+\.zip$', exec: '^flycast\.exe$' }
 
   - id: dosbox_staging
     name: DOSBox Staging
@@ -207,6 +237,8 @@ standalone:
         - { type: flatpak, ref: io.github.dosbox-staging }
       aarch64:
         - { type: flatpak, ref: io.github.dosbox-staging }
+      windows-x86_64:
+        - { type: archive, repo: dosbox-staging/dosbox-staging, asset: '^dosbox-staging-windows-x64-v[0-9.]+\.zip$', exec: '^dosbox\.exe$', portable: dosbox-staging.conf }
 
   - id: scummvm
     name: ScummVM
@@ -219,6 +251,8 @@ standalone:
         - { type: flatpak, ref: org.scummvm.ScummVM }
       aarch64:
         - { type: flatpak, ref: org.scummvm.ScummVM }
+      windows-x86_64:
+        - { type: archive, page: https://www.scummvm.org/downloads/, pattern: '(?P<url>https://downloads\.scummvm\.org/frs/scummvm/(?P<version>[0-9.]+)/scummvm-(?P=version)-win32-x86_64\.zip)"', exec: '^scummvm\.exe$', portable: scummvm.ini }
 
   - id: hatari
     name: Hatari
@@ -243,6 +277,8 @@ standalone:
         - { type: appimage, repo: Vita3K/Vita3K, asset: '^Vita3K-x86_64\.AppImage$', rolling: true }
       aarch64:
         - { type: appimage, repo: Vita3K/Vita3K, asset: '^Vita3K-aarch64\.AppImage$', rolling: true }
+      windows-x86_64:
+        - { type: archive, repo: Vita3K/Vita3K, asset: '^windows-latest\.zip$', rolling: true, exec: '^Vita3K\.exe$', portable: portable/ }
 
   - id: shadps4
     name: shadPS4
@@ -253,6 +289,8 @@ standalone:
     builds:
       x86_64:
         - { type: archive, repo: shadps4-emu/shadPS4, asset: '^shadps4-linux-sdl-.*\.zip$', exec: '\.AppImage$' }
+      windows-x86_64:
+        - { type: archive, repo: shadps4-emu/shadPS4, asset: '^shadps4-win64-sdl-.*\.zip$', exec: '^shadPS4\.exe$', portable: user/ }
 
   - id: redream
     name: Redream
@@ -264,6 +302,8 @@ standalone:
     builds:
       x86_64:
         - { type: archive, url: 'https://redream.io/download/redream.x86_64-linux-v1.5.0.tar.gz', version: '1.5.0', exec: '^redream$' }
+      windows-x86_64:
+        - { type: archive, url: 'https://redream.io/download/redream.x86_64-windows-v1.5.0.zip', version: '1.5.0', exec: '^redream\.exe$' }
 
   - id: vice
     name: VICE
@@ -288,6 +328,8 @@ standalone:
         - { type: flatpak, ref: org.openmsx.openMSX }
       aarch64:
         - { type: flatpak, ref: org.openmsx.openMSX }
+      windows-x86_64:
+        - { type: archive, repo: openMSX/openMSX, asset: '^openmsx-[0-9.]+-windows-vc-x64-bin\.zip$', exec: '^openmsx\.exe$' }
 
 cores:
   # The eight default cores of es-launcher
@@ -301,7 +343,7 @@ cores:
   - { id: flycast, name: Flycast, systems: [dreamcast, naomi, atomiswave] }
   # Alternatives
   - { id: swanstation, name: SwanStation, systems: [psx] }
-  - { id: mednafen_psx_hw, name: Beetle PSX HW, systems: [psx], arch: [x86_64] }
+  - { id: mednafen_psx_hw, name: Beetle PSX HW, systems: [psx], arch: [x86_64, windows-x86_64] }
   - { id: pcsx_rearmed, name: PCSX ReARMed, systems: [psx] }
   - { id: ppsspp, name: PPSSPP, systems: [psp] }
   - { id: nestopia, name: Nestopia UE, systems: [nes] }
@@ -309,7 +351,7 @@ cores:
   - { id: gpsp, name: gpSP, systems: [gba] }
   - { id: vbam, name: VBA-M, systems: [gba, gb, gbc] }
   - { id: desmume, name: DeSmuME, systems: [nds] }
-  - { id: bsnes, name: bsnes, systems: [snes], arch: [x86_64] }
+  - { id: bsnes, name: bsnes, systems: [snes], arch: [x86_64, windows-x86_64] }
   - { id: parallel_n64, name: ParaLLEl N64, systems: [n64] }
   - { id: melonds, name: melonDS (legacy core), systems: [nds] }
   - { id: mednafen_vb, name: Beetle VB, systems: [virtualboy] }
@@ -319,13 +361,13 @@ cores:
   - { id: mednafen_pce_fast, name: Beetle PCE Fast, systems: [pcengine, pcenginecd] }
   - { id: mednafen_pce, name: Beetle PCE, systems: [pcengine, pcenginecd, supergrafx] }
   - { id: mednafen_supergrafx, name: Beetle SuperGrafx, systems: [supergrafx, pcengine, pcenginecd] }
-  - { id: mednafen_saturn, name: Beetle Saturn, systems: [saturn], arch: [x86_64] }
+  - { id: mednafen_saturn, name: Beetle Saturn, systems: [saturn], arch: [x86_64, windows-x86_64] }
   - { id: yabasanshiro, name: YabaSanshiro, systems: [saturn] }
-  - { id: kronos, name: Kronos, systems: [saturn], arch: [x86_64] }
-  - { id: genesis_plus_gx_expanded, name: Genesis Plus GX Expanded, systems: [megadrive] }
+  - { id: kronos, name: Kronos, systems: [saturn], arch: [x86_64, windows-x86_64] }
+  - { id: genesis_plus_gx_expanded, name: Genesis Plus GX Expanded, systems: [megadrive], arch: [x86_64, aarch64] }
   - { id: fbneo, name: FinalBurn Neo, systems: [fbneo, neogeo, neogeocd, arcade] }
   - { id: neocd, name: NeoCD, systems: [neogeocd] }
-  - { id: mame, name: MAME, systems: [mame, arcade], arch: [x86_64] }
+  - { id: mame, name: MAME, systems: [mame, arcade], arch: [x86_64, windows-x86_64] }
   - { id: mame2003_plus, name: MAME 2003-Plus, systems: [mame, arcade] }
   - { id: stella, name: Stella, systems: [atari2600] }
   - { id: handy, name: Handy, systems: [lynx] }

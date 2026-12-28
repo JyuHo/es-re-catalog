@@ -33,13 +33,17 @@ ES downloads a single file:
       "homepage": "https://www.duckstation.org",
       "binaries": ["duckstation-qt"],      // installed by the system if one of these is in PATH
       "logo": "https://…/icon.png",        // https URL, or a path relative to catalog.json
-      "builds": {                          // per architecture (uname -m), most preferred first
+      "builds": {                          // per architecture (uname -m, or windows-x86_64), most preferred first
         "x86_64": [
           { "type": "appimage", "url": "https://…", "version": "latest-2026-10-13",
             "sha256": "…", "size": 52428800 },
           { "type": "archive", "url": "https://….zip", "version": "1.1",
             "sha256": "…", "size": 1234, "exec": "\\.AppImage$" },   // regex of the program inside
           { "type": "flatpak", "ref": "org.example.App", "remote": "flathub" }
+        ],
+        "windows-x86_64": [
+          { "type": "archive", "url": "https://….7z", "version": "2612", "sha256": "…", "size": 1234,
+            "exec": "^Dolphin\\.exe$", "portable": "portable.txt" }
         ]
       }
     }
@@ -54,6 +58,11 @@ ES downloads a single file:
   }
 }
 ```
+
+For an archive, ES first removes its single top folder, if it has one (`Cemu_2.6/`), then looks for `exec`.
+`portable` is the empty file, or the folder when it ends with `/`, that ES creates next to the program so
+that the emulator keeps its settings there. On Windows every emulator is portable: no installer, no
+administrator, nothing in the registry.
 
 An architecture that has no build is simply absent: ES does not show the entry on that machine.
 A future incompatible change bumps `format`; ES ignores catalogs whose format it does not know.

@@ -185,6 +185,22 @@ standalone:
       windows-x86_64:
         - { type: archive, repo: Frizti/Fritchii, asset: '^Fritchii-v[0-9.]+-Windows-x64\.zip$', exec: '^lichii\.exe$', portable: user/ }
 
+  - id: xbased
+    name: xbased
+    description: Original Xbox emulator, that needs no BIOS file. Experimental on arm64.
+    systems: [xbox]
+    homepage: https://github.com/crazyriddler/xbased
+    license: GPL-3.0
+    logo: logos/xbased.png
+    binaries: [xbased]
+    builds:
+      x86_64:
+        - { type: appimage, repo: crazyriddler/xbased, asset: '^xbased-[0-9.]+-x86_64\.AppImage$' }
+      aarch64:
+        - { type: appimage, repo: crazyriddler/xbased, asset: '^xbased-[0-9.]+-aarch64\.AppImage$' }
+      windows-x86_64:
+        - { type: archive, repo: crazyriddler/xbased, asset: '^xbased-[0-9.]+-windows-x64\.zip$', exec: '^xbased\.exe$' }
+
   - id: xemu
     name: xemu
     description: Original Xbox emulator.

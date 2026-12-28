@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-28T00:55:40Z",
+  "generated": "2026-12-28T00:57:52Z",
   "standalone": [
     {
       "id": "retroarch",
@@ -518,6 +518,50 @@
         ]
       },
       "logo": "logos/fritchii.png"
+    },
+    {
+      "id": "xbased",
+      "name": "xbased",
+      "systems": [
+        "xbox"
+      ],
+      "description": "Original Xbox emulator, that needs no BIOS file. Experimental on arm64.",
+      "homepage": "https://github.com/crazyriddler/xbased",
+      "binaries": [
+        "xbased"
+      ],
+      "license": "GPL-3.0",
+      "builds": {
+        "x86_64": [
+          {
+            "type": "appimage",
+            "url": "https://github.com/crazyriddler/xbased/releases/download/v1.4.9/xbased-1.4.9-x86_64.AppImage",
+            "version": "v1.4.9",
+            "sha256": "0e832397558de7ca7acbdc2d753b68d1acf3eba6775f6738e7fa8e171ea46972",
+            "size": 11352568
+          }
+        ],
+        "aarch64": [
+          {
+            "type": "appimage",
+            "url": "https://github.com/crazyriddler/xbased/releases/download/v1.4.9/xbased-1.4.9-aarch64.AppImage",
+            "version": "v1.4.9",
+            "sha256": "2b538719b9d3dd1a6bc6dad79337b83f40364838038526fb8364bdda79a0bb75",
+            "size": 10902024
+          }
+        ],
+        "windows-x86_64": [
+          {
+            "type": "archive",
+            "url": "https://github.com/crazyriddler/xbased/releases/download/v1.4.9/xbased-1.4.9-windows-x64.zip",
+            "version": "v1.4.9",
+            "exec": "^xbased\\.exe$",
+            "sha256": "834e2b720e966e2da63f387b9f5585b7a9ff94a9ad4f0454875f52c545c11b46",
+            "size": 11131702
+          }
+        ]
+      },
+      "logo": "logos/xbased.png"
     },
     {
       "id": "xemu",

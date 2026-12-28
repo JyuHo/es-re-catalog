@@ -22,7 +22,7 @@ GH_RELEASES = [
                 {"name": "emu-2.0-aarch64.zip", "browser_download_url": "https://example.org/2.0.zip",
                  "updated_at": "2026-10-01T00:00:00Z"}]},
 ]
-INDEX = "2026-11-05 deadbeef snes9x_libretro.so.zip\n2026-11-04 cafebabe gambatte_libretro.so.zip\n"
+INDEX = "2026-11-05 deadbeef snes9x_libretro.so.zip\n2026-11-03 0badf00d snes9x_libretro.dll.zip\n2026-11-04 cafebabe gambatte_libretro.so.zip\n"
 PAGE_HTML = b'<a href="https://dl.example.org/releases/2609b/emu-2609b-x64.AppImage">Linux x64</a>'
 PAGE_SOURCES = {
     "standalone": [{
@@ -45,6 +45,8 @@ standalone:
         - { type: flatpak, ref: org.example.Emu }
       aarch64:
         - { type: archive, repo: o/emu, asset: 'aarch64\\.zip$', exec: '\\.AppImage$' }
+      windows-x86_64:
+        - { type: archive, repo: o/emu, asset: 'aarch64\\.zip$', exec: '^emu\\.exe$', portable: user/ }
 cores:
   - { id: snes9x, name: Snes9x, systems: [snes] }
   - { id: gambatte, name: Gambatte, systems: [gb], arch: [x86_64] }
@@ -91,6 +93,7 @@ class BuildCatalogTests(unittest.TestCase):
         self.assertEqual(appimage["sha256"], "a" * 64)
         self.assertEqual(emu["builds"]["x86_64"][1], {"type": "flatpak", "ref": "org.example.Emu", "remote": "flathub"})
         self.assertEqual(emu["builds"]["aarch64"][0]["exec"], "\\.AppImage$")
+        self.assertEqual(emu["builds"]["windows-x86_64"][0]["portable"], "user/")
         self.assertEqual(bc.validate_catalog(catalog), [])
 
     def test_page_source_reads_url_and_version(self):
@@ -127,7 +130,10 @@ class BuildCatalogTests(unittest.TestCase):
         catalog, resolver, _ = build()
         cores = {c["id"]: c for c in catalog["cores"]["items"]}
         self.assertEqual(cores["snes9x"]["builds"]["x86_64"]["version"], "2026-11-05")
-        self.assertEqual(set(cores["snes9x"]["builds"]), {"x86_64", "aarch64"})
+        self.assertEqual(set(cores["snes9x"]["builds"]), {"x86_64", "aarch64", "windows-x86_64"})
+        self.assertEqual(cores["snes9x"]["builds"]["windows-x86_64"], {
+            "url": "https://buildbot.libretro.com/nightly/windows/x86_64/latest/snes9x_libretro.dll.zip",
+            "version": "2026-11-03", "crc32": "0badf00d"})
         self.assertEqual(set(cores["gambatte"]["builds"]), {"x86_64"})
         self.assertEqual(cores["missing"]["builds"], {})
         self.assertTrue(any("missing" in e for e in resolver.errors))
@@ -160,11 +166,12 @@ class BuildCatalogTests(unittest.TestCase):
     def test_bad_sources_are_reported(self):
         problems = bc.validate_sources({"standalone": [
             {"id": "Bad Id", "name": "x", "systems": [],
-             "builds": {"riscv": [{"type": "archive", "repo": "o/r", "asset": "("}]}}]})
+             "builds": {"riscv": [{"type": "archive", "repo": "o/r", "asset": "(", "portable": "../x"}]}}]})
         self.assertTrue(any("bad id" in p for p in problems))
         self.assertTrue(any("unknown arch" in p for p in problems))
         self.assertTrue(any("regex" in p for p in problems))
         self.assertTrue(any("exec" in p for p in problems))
+        self.assertTrue(any("portable" in p for p in problems))
 
 
 if __name__ == "__main__":

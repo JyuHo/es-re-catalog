@@ -287,6 +287,7 @@ standalone:
     description: PlayStation Vita emulator. Experimental.
     systems: [psvita]
     homepage: https://vita3k.org
+    logo: logos/vita3k.png
     binaries: [Vita3K, vita3k]
     builds:
       x86_64:
@@ -301,6 +302,7 @@ standalone:
     description: PlayStation 4 emulator. Experimental, needs Vulkan.
     systems: [ps4]
     homepage: https://shadps4.net
+    logo: logos/shadps4.png
     binaries: [shadps4]
     builds:
       x86_64:
@@ -314,6 +316,7 @@ standalone:
     systems: [dreamcast]
     homepage: https://redream.io
     license: Proprietary
+    logo: logos/redream.png
     binaries: [redream]
     builds:
       x86_64:
